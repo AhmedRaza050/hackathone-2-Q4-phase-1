@@ -8,6 +8,7 @@ description: "Task list template for feature implementation"
 **Input**: Design documents from `/specs/[###-feature-name]/`
 **Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, contracts/
 
+**Constitution Alignment**: All tasks must align with core principles outlined in constitution.md
 **Tests**: The examples below include test tasks. Tests are OPTIONAL - only include them if explicitly requested in the feature specification.
 
 **Organization**: Tasks are grouped by user story to enable independent implementation and testing of each story.
@@ -17,6 +18,17 @@ description: "Task list template for feature implementation"
 - **[P]**: Can run in parallel (different files, no dependencies)
 - **[Story]**: Which user story this task belongs to (e.g., US1, US2, US3)
 - Include exact file paths in descriptions
+
+## Constitution Compliance Check
+
+*GATE: All tasks must pass this check before implementation begins.*
+
+- **Simplicity First**: Tasks avoid unnecessary complexity for current phase
+- **Incremental Architecture Evolution**: Tasks build appropriately on previous phases
+- **Separation of Concerns**: Tasks maintain clear component boundaries
+- **Production-Minded Design**: Tasks follow production-quality standards
+- **AI-Native Integration**: AI-related tasks follow safe, deterministic patterns
+- **Phase-Based Development**: Task scope aligns with current phase requirements
 
 ## Path Conventions
 

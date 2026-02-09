@@ -1,55 +1,84 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: N/A (initial creation) → 1.0.0
+Modified principles: N/A (initial creation)
+Added sections: All sections (initial creation)
+Removed sections: N/A
+Templates requiring updates: N/A (initial creation)
+Follow-up TODOs: None
+-->
+# Todo Application Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicity First
+Clear, beginner-friendly logic in early phases; Code must be readable and understandable by developers of all skill levels; Focus on clean, straightforward implementations without premature optimization.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Incremental Architecture Evolution
+Each phase builds cleanly on the previous one; Progressive enhancement from simple to complex systems; Every architectural decision must consider the next phase's requirements.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Separation of Concerns
+Logic, data, and UI handled independently; Clear boundaries between application layers; Each component has a single, well-defined responsibility.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Production-Minded Design
+Even learning phases follow production-quality standards; Code must be maintainable, testable, and scalable; Follow industry best practices from the start.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. AI-Native Integration
+LLMs treated as first-class components, not add-ons; AI capabilities planned from early phases; Deterministic behavior with proper guardrails against hallucinations.
 
-### [PRINCIPLE_6_NAME]
+### VI. Phase-Based Development
+Structured progression through defined phases with clear success criteria; Each phase delivers a complete, functional system; No unnecessary complexity before its designated phase.
 
+## Phase Standards
 
-[PRINCIPLE__DESCRIPTION]
+### Phase I – In-Memory Python Console App
+- Language: Python
+- Execution: Console-based (CLI)
+- Data storage: In-memory only (no files, no database)
+- Focus: Clean functions and control flow, CRUD operations for todos, clear user prompts and input validation
+- Constraints: No external databases, no web frameworks
+- Success criteria: App runs without errors, Todos persist during runtime, Code is readable and modular
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Phase II – Full-Stack Web Application
+- Frontend: Next.js
+- Backend: FastAPI
+- ORM/Data layer: SQLModel
+- Database: Neon (Postgres)
+- Focus: RESTful API design, Frontend–backend separation, Persistent storage
+- Constraints: Proper API contracts, Environment-based configuration
+- Success criteria: CRUD works end-to-end, Data persists across sessions, Clean project structure
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Phase III – AI-Powered Todo Chatbot
+- AI Stack: OpenAI ChatKit, Agents SDK, Official MCP SDK
+- Focus: Natural language interaction with todos, AI agent can add tasks, update tasks, explain task status
+- Constraints: Deterministic task execution, Guardrails against hallucinations
+- Success criteria: Chatbot correctly interprets user intent, AI actions map reliably to backend operations
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Phase IV – Local Kubernetes Deployment
+- Tooling: Docker, Minikube, Helm, kubectl-ai, kagent
+- Focus: Containerization, Service orchestration, Local cluster deployment
+- Constraints: Declarative infrastructure, Reproducible setup
+- Success criteria: App runs successfully on local Kubernetes, Services communicate correctly
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Phase V – Advanced Cloud Deployment
+- Cloud & Distributed Systems: Kafka, Dapr, DigitalOcean DOKS
+- Focus: Event-driven architecture, Scalability and resilience, Cloud-native patterns
+- Constraints: Loose coupling between services, Observability readiness
+- Success criteria: Stable cloud deployment, Event-driven task processing, System handles scale gracefully
+
+## Global Constraints
+- Code must be explainable and teachable
+- Each phase must be independently runnable
+- No unnecessary complexity before its phase
+- Documentation required at each stage
+
+## Success Criteria (Overall)
+- Smooth progression from CLI to cloud-native system
+- Clear learning outcomes at each phase
+- AI behaves as a reliable system component
+- Architecture aligns with modern software engineering best practices
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution governs all development activities for the Todo Application project; All architectural decisions must align with these principles; Amendments require documentation of rationale and impact assessment; Each phase must be completed successfully before advancing to the next.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-02-06 | **Last Amended**: 2026-02-06

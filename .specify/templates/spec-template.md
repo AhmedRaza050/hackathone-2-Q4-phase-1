@@ -1,9 +1,21 @@
 # Feature Specification: [FEATURE NAME]
 
-**Feature Branch**: `[###-feature-name]`  
-**Created**: [DATE]  
-**Status**: Draft  
+**Feature Branch**: `[###-feature-name]`
+**Created**: [DATE]
+**Status**: Draft
 **Input**: User description: "$ARGUMENTS"
+
+## Constitution Alignment
+
+*GATE: Must pass before implementation begins.*
+
+### Core Principles Verification
+- **Simplicity First**: Feature requirements are clear and appropriately scoped for current phase
+- **Incremental Architecture Evolution**: Implementation plan builds on previous phases appropriately  
+- **Separation of Concerns**: Feature boundaries clearly defined and separated from other components
+- **Production-Minded Design**: Requirements follow production-quality standards
+- **AI-Native Integration**: AI components, if any, are planned as first-class elements
+- **Phase-Based Development**: Scope aligns with current phase standards and constraints
 
 ## User Scenarios & Testing *(mandatory)*
 
